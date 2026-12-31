@@ -155,7 +155,7 @@
 <footer>
   <span class="mail">contact@qu2x.com</span>
   <hr>
-  <small>© 2026 QU2X. All rights reserved.</small>
+  <small>© <script>document.write(new Date().getFullYear())</script> QU2X. All rights reserved.</small>
 </footer>
 
 </body>
